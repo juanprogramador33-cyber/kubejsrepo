@@ -1,0 +1,49 @@
+{
+  "conditions": [
+    {
+      "modid": "mna",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "mna:barkling",
+  "subtypes": [],
+  "name": "entity.mna.barkling",
+  "name_color": "0x94B18D",
+  "display_nbt": {},
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:empty_prediction",
+    "count": 1
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.barkling",
+  "fabricator_drops": [
+    {
+      "item": "minecraft:stick",
+      "count": 32
+    },
+    {
+      "item": "mna:sachet_water",
+      "count": 1
+    }
+  ],
+  "tier_data": [
+    6,
+    54,
+    354,
+    1254
+  ],
+  "data_per_kill": [
+    1,
+    4,
+    10,
+    18
+  ]
+}

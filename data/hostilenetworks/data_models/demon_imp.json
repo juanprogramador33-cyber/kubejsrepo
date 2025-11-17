@@ -1,0 +1,57 @@
+{
+  "conditions": [
+    {
+      "modid": "mna",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "mna:demon_imp",
+  "subtypes": [],
+  "name": "entity.mna.demon_imp",
+  "name_color": "0x7FD51B",
+  "display_nbt": {},
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:empty_prediction",
+    "count": 1
+  },
+  "base_drop": {
+    "item": "hostilenetworks:nether_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.demon_imp",
+  "fabricator_drops": [
+    {
+      "item": "mna:vinteum_dust",
+      "count": 4
+    },
+    {
+      "item": "mna:sachet_fire",
+      "count": 1
+    },
+    {
+      "item": "mna:mark_of_the_nether",
+      "count": 1
+    },
+    {
+      "item": "minecraft:blaze_powder",
+      "count": 8
+    }
+  ],
+  "tier_data": [
+    6,
+    54,
+    354,
+    1254
+  ],
+  "data_per_kill": [
+    1,
+    4,
+    10,
+    18
+  ]
+}

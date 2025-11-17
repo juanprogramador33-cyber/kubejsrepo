@@ -1,0 +1,53 @@
+{
+  "conditions": [
+    {
+      "modid": "mna",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "mna:witch_hunter",
+  "subtypes": [],
+  "name": "entity.mna.witch_hunter",
+  "name_color": "0xF3F7E2",
+  "display_nbt": {},
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:empty_prediction",
+    "count": 1
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.witch_hunter",
+  "fabricator_drops": [
+    {
+      "item": "mna:sachet_arcane",
+      "count": 1
+    },
+    {
+      "item": "mna:mark_of_the_council",
+      "count": 1
+    },
+    {
+      "item": "minecraft:arrow",
+      "count": 32
+    }
+  ],
+  "tier_data": [
+    6,
+    54,
+    354,
+    1254
+  ],
+  "data_per_kill": [
+    1,
+    4,
+    10,
+    18
+  ]
+}

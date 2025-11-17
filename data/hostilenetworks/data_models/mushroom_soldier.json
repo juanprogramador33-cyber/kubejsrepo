@@ -1,0 +1,77 @@
+{
+  "conditions": [
+    {
+      "modid": "mna",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "mna:mushroom_soldier",
+  "subtypes": [],
+  "name": "entity.mna.mushroom_soldier",
+  "name_color": "0x110FFB",
+  "display_nbt": {},
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:empty_prediction",
+    "count": 1
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.mushroom_soldier",
+  "fabricator_drops": [
+    {
+      "item": "mna:wakebloom",
+      "count": 8
+    },
+    {
+      "item": "mna:tarma_root",
+      "count": 3
+    },
+    {
+      "item": "mna:sachet_earth",
+      "count": 1
+    },
+    {
+      "item": "minecraft:red_mushroom",
+      "count": 16
+    },
+    {
+      "item": "mna:mark_of_the_fey",
+      "count": 1
+    },
+    {
+      "item": "mna:desert_nova",
+      "count": 8
+    },
+    {
+      "item": "mna:cerublossom",
+      "count": 3
+    },
+    {
+      "item": "minecraft:brown_mushroom",
+      "count": 16
+    },
+    {
+      "item": "mna:aum",
+      "count": 3
+    }
+  ],
+  "tier_data": [
+    6,
+    54,
+    354,
+    1254
+  ],
+  "data_per_kill": [
+    1,
+    4,
+    10,
+    18
+  ]
+}
